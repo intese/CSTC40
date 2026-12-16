@@ -72,6 +72,10 @@ $BIN --demo=2 --shift --png=/tmp/l2.png  # dasselbe mit Shift-Ebene
 $BIN --demo=2                            # Overlay zeigt Layer 2 dauerhaft
 ```
 
+## App-Icon
+
+`Resources/AppIcon.icns` wird mit `./tools/make-icon.sh` aus `tools/make-icon.swift` erzeugt. Das Skript ist nur nötig, wenn das Icon geändert wird.
+
 ## Anpassung an eine andere Tastatur
 
 Hardware-Konstanten stehen in `Sources/VIAProtocol.swift` und `Sources/HIDDevice.swift`:
