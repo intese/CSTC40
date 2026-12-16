@@ -12,5 +12,7 @@ for arch in arm64 x86_64; do
 done
 lipo -create "$TMP/arm64" "$TMP/x86_64" -output $APP/Contents/MacOS/CSTC40Monitor
 cp Info.plist $APP/Contents/Info.plist
+mkdir -p $APP/Contents/Resources
+cp Resources/AppIcon.icns $APP/Contents/Resources/
 codesign --force --sign - $APP >/dev/null 2>&1 || true
 echo "Gebaut: $PWD/$APP ($(lipo -archs $APP/Contents/MacOS/CSTC40Monitor))"
