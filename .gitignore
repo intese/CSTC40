@@ -7,3 +7,6 @@ CSTC40Monitor.dmg
 
 # Lokale Claude-Code-Dateien
 .claude/
+
+# Lokale Projektnotizen für Claude Code
+CLAUDE.md
